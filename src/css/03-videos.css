@@ -98,7 +98,7 @@
 /* vídeo deitado tocando: o card do centro abre na horizontal (16:9) e os vizinhos se afastam */
 .carrossel--largo { --extra: 300px; }
 .vcard--deitado.inteiro { width: 760px; height: 428px; aspect-ratio: auto; margin-left: -380px; top: 46px; }
-.vcard--deitado.inteiro .vcard__loop { object-fit: cover; background: #000; }
+.vcard--deitado.inteiro .vcard__loop { object-fit: contain; background: #000; } /* contain: o Pré-Caju é 4:3 e o cover cortava o palco */
 .vcard.inteiro::after { opacity: .55; transition: opacity .6s var(--ease); }
 .vcard.tocando::after { opacity: 0; }
 .vcard.tocando .vcard__base, .vcard.tocando .vcard__tempo { opacity: 0; transform: translateY(8px); }

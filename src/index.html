@@ -10,9 +10,9 @@
     // js liga as animações de entrada (sem JS tudo aparece no lugar)
     document.documentElement.classList.add('js')
     // abertura com o logo: uma vez por visita e nunca pra quem pediu menos movimento.
-    // ?abertura no endereço força (pra revisar sem abrir aba anônima)
+    // ?abertura no endereço força (pra revisar sem abrir aba anônima), e no localhost ela roda em todo F5
     try {
-      var forcar = /[?&]abertura(=|&|$)/.test(location.search)
+      var forcar = /[?&]abertura(=|&|$)/.test(location.search) || location.hostname === 'localhost'
       if ((forcar || !sessionStorage.getItem('sky-abertura')) && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
         document.documentElement.classList.add('abre')
         sessionStorage.setItem('sky-abertura', '1')

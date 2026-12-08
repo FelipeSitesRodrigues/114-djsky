@@ -6,5 +6,6 @@
   { "id": "festival", "titulo": "Desmantelo", "sub": "Festival", "tempo": "1:01", "w": 1920, "h": 1080 },
   { "id": "casamento-2", "titulo": "Casamento", "sub": "Pista cheia", "tempo": "0:46", "w": 1080, "h": 1920 },
   { "id": "quinze-anos-2", "titulo": "15 anos", "sub": "Aftermovie", "tempo": "1:24", "w": 1920, "h": 1080 },
-  { "id": "rebola", "titulo": "Rebola Vai Malandra", "sub": "Clipe oficial", "tempo": "2:04", "w": 1920, "h": 1080 }
+  { "id": "rebola", "titulo": "Rebola Vai Malandra", "sub": "Clipe oficial", "tempo": "2:04", "w": 1920, "h": 1080 },
+  { "id": "pre-caju", "titulo": "Sky x Pré-Caju", "sub": "Audiovisual oficial", "tempo": "0:44", "w": 2880, "h": 2160 }
 ]

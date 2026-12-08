@@ -21,6 +21,7 @@ lista=(
  "festival|$D/festival.mp4|50|transpose=2,"
  "grandes-eventos|$D/grandes-eventos.mp4|16"
  "formatura|$D/formatura.mp4|40"
+ "pre-caju|../../535_SKY_PRE_CAJU_V001.mp4|24"   # audiovisual oficial Sky x Pré-Caju (2026-12-08), 4:3
 )
 for item in "${lista[@]}"; do
   IFS='|' read -r nome arq ini giro <<< "$item"
